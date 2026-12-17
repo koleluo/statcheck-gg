@@ -32,7 +32,6 @@ A full-stack League of Legends stats platform inspired by OP.GG. Search any NA s
 - **LP & KDA trend charts** — visualised with Recharts
 - **Champion directory** — all 160+ champions synced from Data Dragon on startup, sortable by win/pick/ban rate and KDA
 - **Champion detail** — radar chart, stats panel, recent match log
-- **Recent searches** — suggestions from DB with recent search history and favorites stored locally
 - **Responsive** — mobile-first dark theme
 
 ## Project Structure
